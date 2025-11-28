@@ -148,6 +148,26 @@ footer {
 .cert-btn:hover {
   background: #1f8cff;
 }
+
+/* ------------------- Responsive for Mobile & Laptop ------------------- */
+@media screen and (max-width: 768px) {
+  header h1 { font-size: 32px; }
+  header p { font-size: 16px; }
+  nav a { display: block; margin: 8px 0; }
+  .profile-img { width: 120px; height: 120px; }
+  section { padding: 40px 15px; }
+  h2 { font-size: 24px; }
+  .card { padding: 20px; }
+}
+
+@media screen and (min-width: 769px) {
+  header h1 { font-size: 48px; }
+  header p { font-size: 18px; }
+  .profile-img { width: 160px; height: 160px; }
+  section { padding: 70px 20px; }
+  h2 { font-size: 28px; }
+}
+
 /*.cert-card {
   background: white;
   padding: 20px;
